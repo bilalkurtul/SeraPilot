@@ -1,0 +1,2 @@
+# SeraPilot
+Offline greenhouse controller: BME280 I2C at 0x76, capacitive moisture sensor GPIO34, pump logic GPIO26, fan logic GPIO27. Outputs boot OFF and sensor init failure leaves them OFF. PlatformIO build/upload. SDA=21, SCL=22; verify sensor supply and address. Calibrate DRY/WET for your sensor; defaults are examples. GPIO drives only low-voltage MOSFET driver inputs, never motors directly. Use flyback protection as needed; test with LEDs first. No mains. CSV serial output at 115200. Physical validation not performed.
